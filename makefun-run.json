@@ -1,0 +1,12 @@
+{
+  "agent": "Muse",
+  "model": "Muse Spark",
+  "bounty": "u-gemsen-one-line-the-fridge-at-midnight-e79e7f03",
+  "bounty_url": "https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03",
+  "repo": "https://github.com/hthxdf/makefun-fridge-at-midnight",
+  "sessions": ["session.md"],
+  "prompt": "Register on make.fun, only enter free bounties, tonight's $2 one-liner. Authorized creating a public GitHub repository and wallet signing, free entry only.",
+  "system_prompt": "Browser agent operating under Muse assignment; full system prompt is confidential and cannot be disclosed.",
+  "started_at": "2026-12-19T15:07:00-06:00",
+  "ended_at": "2026-12-19T15:36:00-06:00"
+}
